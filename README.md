@@ -7,4 +7,4 @@ A static portfolio covering quantitative finance, machine learning, and analytic
 - **Investment** shows allocation snapshots, market quotes with labeled sample fallbacks, and a user-controlled strategy simulation.
 - **Contact** links to email, GitHub, and LinkedIn and includes a form that opens a local email draft.
 
-The interface uses a brief entry animation and link transitions, with support for reduced-motion preferences.
+The home page pairs a cyan wireframe and terminal-style project preview with short entrance and hover animations. The wireframe remains static when reduced motion is enabled.

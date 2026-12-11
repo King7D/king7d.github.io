@@ -28,7 +28,7 @@
       <header class="site-header">
         <a class="skip-link cyber-btn" href="#main-content">Skip to content</a>
         <nav class="site-nav" aria-label="Main navigation">
-          <a class="wordmark" href="${href('index.html')}">Xiaoxian Wang</a>
+          <a class="wordmark" href="${href('index.html')}"><span class="wordmark-mark" aria-hidden="true">[XW]</span> Xiaoxian Wang</a>
           <ul>${links}</ul>
         </nav>
       </header>`);

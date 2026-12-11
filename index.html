@@ -5,46 +5,57 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="description" content="Xiaoxian Wang’s portfolio of quantitative research, machine learning and business analytics." />
   <title>Xiaoxian Wang | Quantitative Research &amp; Machine Learning</title>
-  <link rel="stylesheet" href="global.css?v=20261211" />
-  <script src="global.js?v=20261211" defer></script>
+  <link rel="stylesheet" href="global.css?v=20261211b" />
+  <script src="global.js?v=20261211b" defer></script>
+  <script src="surface.js?v=20261211b" defer></script>
 </head>
-<body>
+<body class="hub-home">
+  <canvas id="hub-surface" aria-hidden="true"></canvas>
   <main id="main-content" class="site-main">
-    <section class="home-hero">
-      <div class="hero-copy">
-        <p class="eyebrow">Quantitative research · Machine learning</p>
-        <h1>Xiaoxian Wang</h1>
+    <section class="hub-hero" aria-labelledby="home-name">
+      <div class="hub-card">
+        <p class="eyebrow hub-eyebrow">Quantitative systems / Machine learning</p>
+        <h1 id="home-name">Xiaoxian<br /><span>Wang</span></h1>
         <p class="lede">I build tools for quantitative research, from generating trading signals to testing them with historical market data.</p>
-        <div class="actions">
-          <a class="cyber-btn" href="projects.html">Explore projects <span aria-hidden="true">↗</span></a>
-          <a class="secondary-link" href="about.html">About me <span aria-hidden="true">→</span></a>
+
+        <a class="hub-terminal" href="projects/neuraquant.html" aria-labelledby="terminal-title">
+          <div class="hub-terminal-head">
+            <span class="terminal-lights" aria-hidden="true"><i></i><i></i><i></i></span>
+            <h2 id="terminal-title">NeuraQuant <span> / Research workflow</span></h2>
+            <span class="terminal-arrow" aria-hidden="true">↗</span>
+          </div>
+          <ol class="hub-workflow">
+            <li><span aria-hidden="true">&gt;</span> Generate factor hypotheses</li>
+            <li><span aria-hidden="true">&gt;</span> Implement candidate factors</li>
+            <li><span aria-hidden="true">&gt;</span> Backtest and record results</li>
+          </ol>
+        </a>
+
+        <div class="hub-bottom">
+          <div class="actions">
+            <a class="cyber-btn" href="projects.html">Explore projects <span aria-hidden="true">↗</span></a>
+            <a class="secondary-link" href="about.html">About me <span aria-hidden="true">→</span></a>
+          </div>
+          <div class="hub-study">
+            <a href="about.html#education" aria-label="Education">UBC MBAN · CQF with Distinction</a>
+          </div>
         </div>
       </div>
-      <aside class="research-panel" aria-labelledby="featured-title">
-        <p class="eyebrow">Featured project</p>
-        <h2 id="featured-title">NeuraQuant</h2>
-        <p>An LLM-assisted workflow for researching and validating alpha factors in crypto markets.</p>
-        <ol class="research-steps">
-          <li><span aria-hidden="true">01</span> Generate factor hypotheses</li>
-          <li><span aria-hidden="true">02</span> Implement candidate factors</li>
-          <li><span aria-hidden="true">03</span> Backtest and record results</li>
-        </ol>
-        <a href="projects/neuraquant.html" class="secondary-link">View the workflow <span aria-hidden="true">→</span></a>
-      </aside>
-    </section>
-    <section class="home-index" aria-label="Education and links">
-      <div class="home-index-item">
-        <h2><a href="about.html#education">Education <span aria-hidden="true">↗</span></a></h2>
-        <p>UBC Master of Business Analytics<br />CQF with Distinction</p>
-      </div>
-      <div class="home-index-item">
-        <h2><a href="investment.html">Investment <span aria-hidden="true">↗</span></a></h2>
-        <p>Asset allocations, market quotes and a strategy simulation</p>
-      </div>
-      <div class="home-index-item">
-        <h2><a href="contact.html">Contact <span aria-hidden="true">↗</span></a></h2>
-        <p>Email, LinkedIn and GitHub</p>
-      </div>
+
+      <section class="hub-index" aria-label="Explore the portfolio">
+        <a class="hub-tile" href="projects/neuraquant.html">
+          <h2>NeuraQuant <span aria-hidden="true">↗</span></h2>
+          <p>LLM-assisted alpha factor research and backtesting</p>
+        </a>
+        <a class="hub-tile" href="investment.html">
+          <h2>Investment <span aria-hidden="true">↗</span></h2>
+          <p>Asset allocations, market quotes and a strategy simulation</p>
+        </a>
+        <a class="hub-tile" href="contact.html">
+          <h2>Contact <span aria-hidden="true">↗</span></h2>
+          <p>Email, LinkedIn and GitHub</p>
+        </a>
+      </section>
     </section>
   </main>
 </body>
