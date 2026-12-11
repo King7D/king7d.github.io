@@ -1,235 +1,51 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Xiaoxian Wang | Secure Datastream Connect</title>
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-  <link rel="stylesheet" href="global.css?v=20260702c" />
-  <script src="global.js?v=20260702c"></script>
-  <style>
-    .contact-container {
-      max-width: 1150px;
-      margin: 0 auto;
-      padding: 150px 20px 80px;
-      position: relative;
-      z-index: 10;
-    }
-    .cyber-input {
-      width: 100%;
-      background: rgba(0, 0, 0, .55);
-      border: 1px solid rgba(0, 240, 255, .15);
-      border-radius: 2px;
-      color: #fff;
-      font-family: var(--font-mono);
-      font-size: .8rem;
-      padding: .65rem .9rem;
-      outline: none;
-      transition: border-color .3s, box-shadow .3s;
-    }
-    .cyber-input:focus {
-      border-color: var(--q-cyan);
-      box-shadow: 0 0 14px rgba(0, 240, 255, .18);
-    }
-    .contact-card-head {
-      display: flex;
-      align-items: center;
-      gap: .75rem;
-      margin-bottom: .75rem;
-    }
-    .contact-icon {
-      width: 34px;
-      height: 34px;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      border: 1px solid rgba(0, 240, 255, .28);
-      border-radius: 4px;
-      color: var(--q-cyan);
-      background: rgba(0, 240, 255, .06);
-      font-family: var(--font-mono);
-      font-size: .72rem;
-      font-weight: 700;
-      letter-spacing: .02em;
-      box-shadow: var(--glow-cyan);
-      flex: 0 0 auto;
-    }
-    .contact-icon.gold {
-      border-color: rgba(255, 170, 0, .32);
-      color: var(--q-gold);
-      background: rgba(255, 170, 0, .07);
-      box-shadow: var(--glow-gold);
-    }
-    .profile-ring {
-      position: relative;
-      width: 132px; height: 132px;
-      border-radius: 50%;
-      padding: 4px;
-      background: conic-gradient(from 0deg, var(--q-cyan), transparent 30%, var(--q-blue) 60%, transparent 80%, var(--q-cyan));
-      animation: spin-ring 7s linear infinite;
-    }
-    .profile-ring img {
-      width: 100%; height: 100%;
-      border-radius: 50%; object-fit: cover;
-      border: 3px solid #000;
-      animation: spin-ring 7s linear infinite reverse;
-    }
-    @keyframes spin-ring { to { transform: rotate(360deg); } }
-  </style>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact | Xiaoxian Wang</title>
+  <link rel="stylesheet" href="global.css?v=20261211" />
+  <script src="global.js?v=20261211" defer></script>
 </head>
-<body class="scanlines-overlay" data-bg="warp" data-accent="green">
-
-  <main class="contact-container">
-    <!-- Title -->
-    <div class="mb-12 text-center" data-animate="down">
-      <p class="tech-label">// ESTABLISHING INTERACTIVE COMMS CHANNEL</p>
-      <h2 class="tech-title text-4xl md:text-5xl font-black text-white glow-text-green uppercase" data-scramble>DATALINK NODE</h2>
-      <p class="font-mono text-[10px] text-gray-500 mt-2">// SECURE_ESTABLISHED // NO_TRACE</p>
-    </div>
-
-    <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 mb-10">
-
-      <!-- ID card -->
-      <div class="lg:col-span-5 cyber-card holo-sweep flex flex-col items-center text-center" data-tilt data-animate="left">
-        <span class="sweep"></span>
-        <p class="text-[9px] font-mono text-gray-500 self-start mb-4">// QUANT_TRADER // SYS_DEV</p>
-        <div class="profile-ring mb-5">
-          <img src="pictures/profile_picture.jpg" alt="Xiaoxian Wang" />
-        </div>
-        <h3 class="tech-title text-xl text-white glow-text-cyan mb-2">XIAOXIAN WANG</h3>
-        <p class="text-xs text-gray-400 leading-relaxed mb-5 max-w-xs">
-          Developing high-frequency quantitative systems &amp; scalable neural architectures.
-        </p>
-        <div class="grid grid-cols-2 gap-3 w-full text-left">
-          <div class="metric-block">
-            <div class="metric-label">Status</div>
-            <div class="metric-value text-green-400 text-xs">● ONLINE // OPEN</div>
-          </div>
-          <div class="metric-block">
-            <div class="metric-label">Location</div>
-            <div class="metric-value text-white text-xs">VANCOUVER, CA</div>
-          </div>
-          <div class="metric-block">
-            <div class="metric-label">Timezone</div>
-            <div class="metric-value text-white text-xs">PST (UTC-08)</div>
-          </div>
-          <div class="metric-block">
-            <div class="metric-label">Meteo</div>
-            <div class="metric-value text-cyan-400 text-xs" id="weather-val">LOADING...</div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Channel cards -->
-      <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-4">
-        <a href="https://www.linkedin.com/in/xiaoxianwang6" target="_blank" rel="noopener" class="cyber-card block" data-animate="up" data-delay="0.05">
-          <div class="contact-card-head">
-            <span class="contact-icon">in</span>
-            <p class="text-[9px] font-mono text-gray-500 m-0">// LINKEDIN</p>
-          </div>
-          <h4 class="tech-title text-sm text-cyan-400 mb-1">CONNECT PROFILE</h4>
-          <p class="text-xs font-mono text-gray-300 m-0 break-all">/in/xiaoxianwang6</p>
-        </a>
-        <a href="https://github.com/King7D" target="_blank" rel="noopener" class="cyber-card block" data-animate="up" data-delay="0.1">
-          <div class="contact-card-head">
-            <span class="contact-icon">GH</span>
-            <p class="text-[9px] font-mono text-gray-500 m-0">// GITHUB</p>
-          </div>
-          <h4 class="tech-title text-sm text-cyan-400 mb-1">DECRYPT REPOSITORIES</h4>
-          <p class="text-xs font-mono text-gray-300 m-0 break-all">github.com/King7D</p>
-        </a>
-        <a href="mailto:wangxiaoxian2016@gmail.com" class="cyber-card cyber-card-gold block sm:col-span-2" data-animate="up" data-delay="0.15">
-          <div class="contact-card-head">
-            <span class="contact-icon gold">@</span>
-            <p class="text-[9px] font-mono text-gray-500 m-0">// EMAIL</p>
-          </div>
-          <h4 class="tech-title text-sm text-yellow-500 mb-1">DIRECT CHANNEL</h4>
-          <p class="text-xs font-mono text-gray-300 m-0 break-all">wangxiaoxian2016@gmail.com</p>
-        </a>
-      </div>
-    </div>
-
-    <!-- Secure form terminal -->
-    <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
-      <div class="lg:col-span-7 cyber-card" data-animate="up">
-        <div class="flex justify-between items-center mb-4">
-          <h3 class="tech-title text-base text-white m-0">// SECURE_DATALINK_TERMINAL</h3>
-          <span class="status-chip chip-green">ACTIVE // NO_TRACE</span>
-        </div>
-        <p class="text-xs text-gray-400 leading-relaxed mb-5">
-          For algorithmic collaboration, quantitative consulting, or systems engineering,
-          establish a datalink using the form. All datastreams are routed immediately.
-        </p>
-        <form id="datalink-form" class="space-y-4">
-          <div>
-            <label class="font-mono text-[10px] text-cyan-400/80 block mb-1">FROM &gt;</label>
-            <input type="email" id="dl-from" class="cyber-input" placeholder="your@email.com" required />
-          </div>
-          <div>
-            <label class="font-mono text-[10px] text-cyan-400/80 block mb-1">SUBJ &gt;</label>
-            <input type="text" id="dl-subj" class="cyber-input" placeholder="Transmission subject" required />
-          </div>
-          <div>
-            <label class="font-mono text-[10px] text-cyan-400/80 block mb-1">BODY &gt;</label>
-            <textarea id="dl-body" rows="5" class="cyber-input" placeholder="Encrypted payload..." required></textarea>
-          </div>
-          <button type="submit" class="cyber-btn w-full">SEND SECURE DATASTREAM &gt;&gt;</button>
+<body>
+  <main id="main-content" class="site-main">
+    <header class="page-intro">
+      <h1>Contact</h1>
+      <p class="lede">Get in touch about quantitative research, machine learning or analytics.</p>
+    </header>
+    <div class="contact-grid">
+      <section class="cyber-card" aria-labelledby="message-title">
+        <h2 id="message-title">Compose an email</h2>
+        <p class="form-note">The form opens a draft in your email app.</p>
+        <form id="datalink-form">
+          <label for="dl-from">Your email</label>
+          <input type="email" id="dl-from" name="from" autocomplete="email" required />
+          <label for="dl-subj">Subject</label>
+          <input id="dl-subj" name="subject" required />
+          <label for="dl-body">Message</label>
+          <textarea id="dl-body" name="message" rows="5" required></textarea>
+          <button class="cyber-btn" type="submit">Open email draft <span aria-hidden="true">↗</span></button>
         </form>
-      </div>
-
-      <!-- System logger -->
-      <div class="lg:col-span-5 terminal-panel flex flex-col" data-animate="right">
-        <div class="terminal-head">
-          <span class="term-dot bg-red-500/60"></span>
-          <span class="term-dot bg-yellow-500/60"></span>
-          <span class="term-dot bg-green-500/60"></span>
-          <span class="text-[9px] text-gray-600 ml-2 font-mono">// TEL_SYS_LOGGER</span>
-        </div>
-        <div class="p-4 font-mono text-[11px] text-green-400/85 space-y-1.5 flex-1" id="sys-logger">
-          <div>&gt; PORT: 8443 established...</div>
-          <div>&gt; TLS: V1.3 encryption valid.</div>
-          <div>&gt; ROUTE: personal inbox</div>
-          <div class="text-gray-500">&gt; status: waiting_payload_input... <span class="animate-pulse">_</span></div>
-        </div>
-        <div class="border-t border-white/5 px-4 py-2 font-mono text-[9px] text-gray-600">
-          ID: SEC_DATA_CON_7D
-        </div>
-      </div>
+      </section>
+      <aside class="contact-links" aria-label="Contact links">
+        <img class="contact-portrait" src="pictures/profile_picture.jpg" alt="Xiaoxian Wang" width="96" height="96" />
+        <h2>Xiaoxian Wang</h2>
+        <p>Vancouver, Canada</p>
+        <ul>
+          <li><a href="mailto:wangxiaoxian2016@gmail.com">Email <span>wangxiaoxian2016@gmail.com</span></a></li>
+          <li><a href="https://www.linkedin.com/in/xiaoxianwang6">LinkedIn <span>/in/xiaoxianwang6</span></a></li>
+          <li><a href="https://github.com/King7D">GitHub <span>King7D</span></a></li>
+        </ul>
+      </aside>
     </div>
   </main>
-
   <script>
-    document.addEventListener('DOMContentLoaded', () => {
-      // Secure datalink form → mailto
-      const form = document.getElementById('datalink-form');
-      const logger = document.getElementById('sys-logger');
-      form.addEventListener('submit', (e) => {
-        e.preventDefault();
-        const fromVal = document.getElementById('dl-from').value;
-        const subjVal = document.getElementById('dl-subj').value;
-        const bodyVal = document.getElementById('dl-body').value;
-        const log = document.createElement('div');
-        log.innerHTML = '&gt; payload encrypted... <span class="text-cyan-400">routing via mail client</span>';
-        logger.appendChild(log);
-        const mailtoLink = `mailto:wangxiaoxian2016@gmail.com?subject=${encodeURIComponent(subjVal)}&body=${encodeURIComponent("Sender: " + fromVal + "\n\n" + bodyVal)}`;
-        setTimeout(() => { window.location.href = mailtoLink; }, 500);
-      });
-
-      // Vancouver weather telemetry
-      fetch('https://api.open-meteo.com/v1/forecast?latitude=49.2827&longitude=-123.1207&current_weather=true')
-        .then((r) => r.json())
-        .then((d) => {
-          const w = d.current_weather;
-          const el = document.getElementById('weather-val');
-          if (w && el) el.textContent = `${Math.round(w.temperature)}°C // ${Math.round(w.windspeed)}KM/H`;
-        })
-        .catch(() => {
-          const el = document.getElementById('weather-val');
-          if (el) el.textContent = 'OFFLINE';
-        });
+    document.getElementById('datalink-form').addEventListener('submit', (event) => {
+      event.preventDefault();
+      const fields = new FormData(event.currentTarget);
+      const subject = encodeURIComponent(fields.get('subject'));
+      const body = encodeURIComponent('Sender: ' + fields.get('from') + '\n\n' + fields.get('message'));
+      window.location.href = 'mailto:wangxiaoxian2016@gmail.com?subject=' + subject + '&body=' + body;
     });
   </script>
 </body>

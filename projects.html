@@ -1,217 +1,33 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Xiaoxian Wang | Project Telemetry Modules</title>
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-  <link rel="stylesheet" href="global.css?v=20260702c" />
-  <script src="global.js?v=20260702c"></script>
-  <style>
-    .projects-container {
-      max-width: 1200px;
-      margin: 0 auto;
-      padding: 150px 20px 60px 20px;
-      position: relative;
-      z-index: 10;
-    }
-    .blade-card {
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      height: 100%;
-      text-decoration: none;
-    }
-  </style>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Projects | Xiaoxian Wang</title>
+  <link rel="stylesheet" href="global.css?v=20261211" />
+  <script src="global.js?v=20261211" defer></script>
 </head>
-<body class="scanlines-overlay" data-bg="cubes" data-accent="cyan">
-
-  <main class="projects-container">
-    <!-- Title Section -->
-    <div class="mb-12 text-center" data-animate="down">
-      <p class="tech-label">// QUANTUM PROJECT BLADES // PIPELINE DEPLOYMENTS</p>
-      <h2 class="tech-title text-4xl md:text-5xl font-black text-white glow-text-cyan uppercase" data-scramble>PROJECT ARCHIVE</h2>
-    </div>
-
-    <!-- Active Projects Rack -->
-    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-16">
-
-      <!-- Module 01 : EvoNAS -->
-      <a href="projects/evonas.html" class="cyber-card blade-card holo-sweep" data-tilt data-animate="up" data-delay="0">
-        <span class="sweep"></span>
-        <div>
-          <div class="flex justify-between items-center mb-3">
-            <span class="text-[9px] font-mono text-gray-500">// MODULE_01</span>
-            <span class="status-chip chip-green">ONLINE // STABLE</span>
-          </div>
-          <h3 class="text-lg font-bold tech-title text-cyan-400 mb-2">EVONAS OPERATING SYSTEM</h3>
-          <p class="text-xs text-gray-400 font-sans leading-relaxed mb-4">
-            Lightweight, high-throughput NAS operating system architecture specialized for edge
-            artificial intelligence processing and decentralized database coordination.
-          </p>
-        </div>
-        <div class="border-t border-white/5 pt-3 mt-4 flex items-center justify-between">
-          <span class="text-xs font-mono font-bold text-white hover:text-cyan-400 transition-colors select-none">&gt;&gt; RUN_DIAGNOSTICS</span>
-          <span class="text-[9px] font-mono text-gray-600">PORT: 8443</span>
-        </div>
-      </a>
-
-      <!-- Module 02 : Inventory -->
-      <a href="projects/inventory.html" class="cyber-card blade-card holo-sweep" data-tilt data-animate="up" data-delay="0.06">
-        <span class="sweep"></span>
-        <div>
-          <div class="flex justify-between items-center mb-3">
-            <span class="text-[9px] font-mono text-gray-500">// MODULE_02</span>
-            <span class="status-chip chip-cyan">COMPILED // DORMANT</span>
-          </div>
-          <h3 class="text-lg font-bold tech-title text-cyan-400 mb-2">INVENTORY TRACKING SYSTEM</h3>
-          <p class="text-xs text-gray-400 font-sans leading-relaxed mb-4">
-            Flask + SQLAlchemy inventory management utility with CSV import/export, live sorting
-            and a responsive control interface.
-          </p>
-        </div>
-        <div class="border-t border-white/5 pt-3 mt-4 flex items-center justify-between">
-          <span class="text-xs font-mono font-bold text-white transition-colors select-none">&gt;&gt; RUN_DIAGNOSTICS</span>
-          <span class="text-[9px] font-mono text-gray-600">PORT: 9000</span>
-        </div>
-      </a>
-
-      <!-- Module 03 : Digit Classification -->
-      <a href="projects/digit.html" class="cyber-card blade-card holo-sweep" data-tilt data-animate="up" data-delay="0.12">
-        <span class="sweep"></span>
-        <div>
-          <div class="flex justify-between items-center mb-3">
-            <span class="text-[9px] font-mono text-gray-500">// MODULE_03</span>
-            <span class="status-chip chip-green">ONLINE // HIGH_PERF</span>
-          </div>
-          <h3 class="text-lg font-bold tech-title text-cyan-400 mb-2">DIGIT CLASSIFICATION NETWORK</h3>
-          <p class="text-xs text-gray-400 font-sans leading-relaxed mb-4">
-            k-NN classifier tuned with cross-validation on MNIST pixel data, evaluated through
-            accuracy metrics and confusion matrix analysis.
-          </p>
-        </div>
-        <div class="border-t border-white/5 pt-3 mt-4 flex items-center justify-between">
-          <span class="text-xs font-mono font-bold text-white transition-colors select-none">&gt;&gt; RUN_DIAGNOSTICS</span>
-          <span class="text-[9px] font-mono text-gray-600">PORT: 5050</span>
-        </div>
-      </a>
-
-      <!-- Module 04 : Intel Edge Solutions -->
-      <a href="projects/IESC.html" class="cyber-card blade-card holo-sweep" data-tilt data-animate="up" data-delay="0.18">
-        <span class="sweep"></span>
-        <div>
-          <div class="flex justify-between items-center mb-3">
-            <span class="text-[9px] font-mono text-gray-500">// MODULE_04</span>
-            <span class="status-chip chip-green">ONLINE // ACCELERATED</span>
-          </div>
-          <h3 class="text-lg font-bold tech-title text-cyan-400 mb-2">INTEL EDGE SOLUTIONS</h3>
-          <p class="text-xs text-gray-400 font-sans leading-relaxed mb-4">
-            IoT smart-city framework leveraging OpenVINO to accelerate multi-stream computer
-            vision for adaptive traffic-light control.
-          </p>
-        </div>
-        <div class="border-t border-white/5 pt-3 mt-4 flex items-center justify-between">
-          <span class="text-xs font-mono font-bold text-white transition-colors select-none">&gt;&gt; RUN_DIAGNOSTICS</span>
-          <span class="text-[9px] font-mono text-gray-600">PORT: 8008</span>
-        </div>
-      </a>
-
-      <!-- Module 05 : Cyber Tarot -->
-      <a href="projects/tarot.html" class="cyber-card blade-card holo-sweep" data-tilt data-animate="up" data-delay="0.24">
-        <span class="sweep"></span>
-        <div>
-          <div class="flex justify-between items-center mb-3">
-            <span class="text-[9px] font-mono text-gray-500">// MODULE_05</span>
-            <span class="status-chip chip-cyan">COMPILED // STABLE</span>
-          </div>
-          <h3 class="text-lg font-bold tech-title text-cyan-400 mb-2">CYBER TAROT INTELLIGENCE</h3>
-          <p class="text-xs text-gray-400 font-sans leading-relaxed mb-4">
-            A playful generative engine that parses tarot archetype algorithms to synthesize
-            creative personal readings in terminal-styled grids.
-          </p>
-        </div>
-        <div class="border-t border-white/5 pt-3 mt-4 flex items-center justify-between">
-          <span class="text-xs font-mono font-bold text-white transition-colors select-none">&gt;&gt; RUN_DIAGNOSTICS</span>
-          <span class="text-[9px] font-mono text-gray-600">PORT: 4200</span>
-        </div>
-      </a>
-
-      <!-- Module 06 : Heart Disease -->
-      <a href="projects/heart-disease.html" class="cyber-card blade-card holo-sweep" data-tilt data-animate="up" data-delay="0.3">
-        <span class="sweep"></span>
-        <div>
-          <div class="flex justify-between items-center mb-3">
-            <span class="text-[9px] font-mono text-gray-500">// MODULE_06</span>
-            <span class="status-chip chip-green">ONLINE // CLINICAL</span>
-          </div>
-          <h3 class="text-lg font-bold tech-title text-cyan-400 mb-2">HEART DISEASE PREDICTOR</h3>
-          <p class="text-xs text-gray-400 font-sans leading-relaxed mb-4">
-            Predictive model on the Cleveland dataset estimating heart-disease likelihood from
-            medical attributes and lifestyle factors.
-          </p>
-        </div>
-        <div class="border-t border-white/5 pt-3 mt-4 flex items-center justify-between">
-          <span class="text-xs font-mono font-bold text-white transition-colors select-none">&gt;&gt; RUN_DIAGNOSTICS</span>
-          <span class="text-[9px] font-mono text-gray-600">PORT: 6060</span>
-        </div>
-      </a>
-
-    </div>
-
-    <!-- Active Quantitative Pipelines Header -->
-    <div class="mb-10 text-center" data-animate="up">
-      <p class="tech-label">// ACTIVE STRATEGY CHANNELS // ALPHA DEPLOYMENTS</p>
-      <h3 class="tech-title text-2xl font-bold text-white glow-text-gold uppercase">STRATEGY PIPELINES</h3>
-    </div>
-
-    <!-- Strategy Pipeline Cards -->
-    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-4xl mx-auto">
-
-      <!-- Channel 07 : Quantitative Trading Engine -->
-      <a href="projects/invest.html" class="cyber-card cyber-card-gold blade-card holo-sweep" data-tilt data-animate="left">
-        <span class="sweep"></span>
-        <div>
-          <div class="flex justify-between items-center mb-3">
-            <span class="text-[9px] font-mono text-gray-500">// CHANNEL_07</span>
-            <span class="status-chip chip-gold">HFT // LIVE FEED</span>
-          </div>
-          <h3 class="text-lg font-bold tech-title text-yellow-500 mb-2">QUANTITATIVE TRADING ENGINE</h3>
-          <p class="text-xs text-gray-400 font-sans leading-relaxed mb-4">
-            Machine learning-driven portfolio optimization combining trend-similarity scoring
-            with LLM sentiment analysis across global assets.
-          </p>
-        </div>
-        <div class="border-t border-white/5 pt-3 mt-4 flex items-center justify-between">
-          <span class="text-xs font-mono font-bold text-white transition-colors select-none">&gt;&gt; CONNECT_STRATEGY</span>
-          <span class="text-[9px] font-mono text-gray-600">ALPHA: 94.2%</span>
-        </div>
-      </a>
-
-      <!-- Channel 08 : NEURAQUANT (formerly Hull Tactical Model) -->
-      <a href="projects/neuraquant.html" class="cyber-card cyber-card-gold blade-card holo-sweep" data-tilt data-animate="right">
-        <span class="sweep"></span>
-        <div>
-          <div class="flex justify-between items-center mb-3">
-            <span class="text-[9px] font-mono text-gray-500">// CHANNEL_08</span>
-            <span class="status-chip chip-gold">FLAGSHIP // DEMO_LIVE</span>
-          </div>
-          <h3 class="text-lg font-bold tech-title text-yellow-500 mb-2">NEURAQUANT</h3>
-          <p class="text-xs text-gray-400 font-sans leading-relaxed mb-4">
-            Ensemble market-prediction engine — GBDT + GRU + Transformer stack mapping daily
-            S&amp;P 500 signals into dynamic 0–2x leverage positions. Includes live demo video.
-          </p>
-        </div>
-        <div class="border-t border-white/5 pt-3 mt-4 flex items-center justify-between">
-          <span class="text-xs font-mono font-bold text-white transition-colors select-none">&gt;&gt; WATCH_DEMO ▶</span>
-          <span class="text-[9px] font-mono text-gray-600">HULL SCORE: ~10</span>
-        </div>
-      </a>
-
-    </div>
+<body>
+  <main id="main-content" class="site-main">
+    <header class="page-intro"><h1>Projects</h1></header>
+    <section aria-labelledby="engineering">
+      <h2 id="engineering" class="section-title">Machine learning &amp; software</h2>
+      <ul class="project-grid">
+        <li><a class="project-card" href="projects/evonas.html"><p class="eyebrow">Edge AI</p><h3>EvoNAS <span aria-hidden="true">↗</span></h3><p>Lightweight, high-throughput NAS operating system architecture specialized for edge artificial intelligence processing and decentralized database coordination.</p></a></li>
+        <li><a class="project-card" href="projects/inventory.html"><p class="eyebrow">Web application</p><h3>Inventory Tracking System <span aria-hidden="true">↗</span></h3><p>Flask + SQLAlchemy inventory management utility with CSV import/export, live sorting and a responsive control interface.</p></a></li>
+        <li><a class="project-card" href="projects/digit.html"><p class="eyebrow">Machine learning</p><h3>Digit Classification <span aria-hidden="true">↗</span></h3><p>k-NN classifier tuned with cross-validation on MNIST pixel data, evaluated through accuracy metrics and confusion matrix analysis.</p></a></li>
+        <li><a class="project-card" href="projects/IESC.html"><p class="eyebrow">Computer vision</p><h3>Intel Edge Solutions <span aria-hidden="true">↗</span></h3><p>IoT smart-city framework leveraging OpenVINO to accelerate multi-stream computer vision for adaptive traffic-light control.</p></a></li>
+        <li><a class="project-card" href="projects/tarot.html"><p class="eyebrow">Web application</p><h3>Cyber Tarot <span aria-hidden="true">↗</span></h3><p>A playful generative engine that parses tarot archetype algorithms to synthesize creative personal readings in terminal-styled grids.</p></a></li>
+        <li><a class="project-card" href="projects/heart-disease.html"><p class="eyebrow">Machine learning</p><h3>Heart Disease Predictor <span aria-hidden="true">↗</span></h3><p>Predictive model on the Cleveland dataset estimating heart-disease likelihood from medical attributes and lifestyle factors.</p></a></li>
+      </ul>
+    </section>
+    <section class="ruled-section" aria-labelledby="quantitative">
+      <h2 id="quantitative">Quantitative research</h2>
+      <ul class="project-grid quant-projects">
+        <li><a class="project-card" href="projects/invest.html"><p class="eyebrow">Signal research</p><h3>Quantitative Trading Engine <span aria-hidden="true">↗</span></h3><p>Machine learning-driven portfolio optimization combining trend-similarity scoring with LLM sentiment analysis across global assets.</p></a></li>
+        <li><a class="project-card" href="projects/neuraquant.html"><p class="eyebrow">Factor research</p><h3>NeuraQuant <span aria-hidden="true">↗</span></h3><p>LLM-assisted alpha factor generation, implementation and backtesting for crypto markets.</p></a></li>
+      </ul>
+    </section>
   </main>
-
 </body>
 </html>

@@ -1,12 +1,10 @@
-**Xiaoxian Wang - Personal Portfolio Website**
+# Xiaoxian Wang’s portfolio
 
-Welcome to the repository for my personal portfolio website! This responsive, animated website showcases my skills as a machine learning developer, quantitative trader, and data analyst, as well as my passion for Edge AI. Built with HTML, Tailwind CSS, and JavaScript, the site highlights my projects, education, certifications, and experience.
+A static portfolio covering quantitative finance, machine learning, and analytics. The site uses HTML, CSS, and JavaScript, and is hosted on GitHub Pages.
 
----
-Features:
+- **About** covers education, professional credentials, and experience.
+- **Projects** includes NeuraQuant and other quantitative research, machine learning, and software projects.
+- **Investment** shows allocation snapshots, market quotes with labeled sample fallbacks, and a user-controlled strategy simulation.
+- **Contact** links to email, GitHub, and LinkedIn and includes a form that opens a local email draft.
 
-- Gradient Background Animation: A dynamic background that shifts colors smoothly.
-- Responsive Design: Optimized for all screen sizes with mobile-first design.
-- Navigation: Smooth transitions between sections (Home, About, Projects, Contact) for a seamless user experience.
-- Projects Section: A showcase of past and ongoing AI, ML, and tech projects.
-- Contact Information: Links to my email and LinkedIn for easy reach.
+The interface uses a brief entry animation and link transitions, with support for reduced-motion preferences.

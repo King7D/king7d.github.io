@@ -1,145 +1,51 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Xiaoxian Wang - Machine Learning Developer & Quantitative Trader" />
-  <title>Xiaoxian Wang | Quant Systems Hub</title>
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-  <link rel="stylesheet" href="global.css?v=20260702c" />
-  <script src="global.js?v=20260702c"></script>
-  <style>
-    .hero {
-      width: 100%;
-      min-height: 100vh;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      position: relative;
-      z-index: 10;
-      padding-top: 120px;
-    }
-  </style>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Xiaoxian Wang’s portfolio of quantitative research, machine learning and business analytics." />
+  <title>Xiaoxian Wang | Quantitative Research &amp; Machine Learning</title>
+  <link rel="stylesheet" href="global.css?v=20261211" />
+  <script src="global.js?v=20261211" defer></script>
 </head>
-<body class="scanlines-overlay" data-bg="surface" data-accent="cyan">
-
-  <section class="hero px-4">
-    <div class="max-w-4xl w-full text-center">
-      <div class="cyber-card holo-sweep p-8 md:p-12 mb-8 inline-block w-full text-left relative" data-animate="scale" data-tilt>
-        <span class="sweep"></span>
-        <!-- Floating Telemetry Indicator -->
-        <div class="absolute top-4 right-4 text-[9px] font-mono text-cyan-400/40 select-none">
-          SECURE_ID // 0x4D7A9B
-        </div>
-
-        <p class="tech-label mb-2">// QUANTITATIVE SYSTEMS // MACHINE LEARNING</p>
-
-        <h1 class="tech-title text-4xl md:text-6xl font-black mb-6 tracking-tighter text-white uppercase glow-text-cyan leading-tight">
-          <span data-scramble>Xiaoxian</span><br>
-          <span class="text-cyan-400 glitch" data-text="WANG" data-scramble>Wang</span>
-        </h1>
-
-        <p class="text-lg md:text-xl text-gray-300 mb-8 max-w-2xl font-light leading-relaxed">
-          Engineering high-frequency algorithmic trading pipelines and deep-learning
-          architectures that hunt for market inefficiencies at scale.
-        </p>
-
-        <!-- Simulated Terminal Shell -->
-        <div class="terminal-panel mb-8 text-xs text-cyan-400/90 select-none">
-          <div class="terminal-head">
-            <span class="term-dot bg-red-500/60"></span>
-            <span class="term-dot bg-yellow-500/60"></span>
-            <span class="term-dot bg-green-500/60"></span>
-            <span class="text-[9px] text-gray-600 ml-2 font-mono">neuraquant_terminal_v2.0 // host: local</span>
-          </div>
-          <div id="terminal-stdout" class="space-y-1 p-4 font-mono">
-            <div>&gt; Initializing algorithmic trading nodes... <span class="text-green-400">[SUCCESS]</span></div>
-            <div>&gt; Connecting to global low-latency feeds... <span class="text-green-400">[ESTABLISHED]</span></div>
-            <div id="terminal-typing">&gt; Loading strategy alpha matrices... <span class="animate-pulse">_</span></div>
-          </div>
-        </div>
-
-        <!-- Live metric strip -->
-        <div class="grid grid-cols-2 md:grid-cols-4 gap-3 mb-8">
-          <div class="metric-block">
-            <div class="metric-label">Strategies Deployed</div>
-            <div class="metric-value text-cyan-400" data-counter="12">0</div>
-          </div>
-          <div class="metric-block">
-            <div class="metric-label">Sim. Sharpe Ratio</div>
-            <div class="metric-value text-green-400" data-counter="3.24">0</div>
-          </div>
-          <div class="metric-block">
-            <div class="metric-label">Models In Prod</div>
-            <div class="metric-value text-white" data-counter="8">0</div>
-          </div>
-          <div class="metric-block">
-            <div class="metric-label">Feed Latency</div>
-            <div class="metric-value text-gold-400 text-yellow-500" data-counter="18" data-suffix="ms">0</div>
-          </div>
-        </div>
-
-        <div class="flex flex-col sm:flex-row gap-4 items-center justify-between">
-          <div class="flex gap-4">
-            <a href="about.html" class="cyber-btn">INITIATE &gt;</a>
-            <a href="projects.html" class="cyber-btn cyber-btn-gold">PROJECTS &gt;</a>
-          </div>
-          <div class="flex gap-6 text-[10px] font-mono text-gray-500 mt-4 sm:mt-0 select-none">
-            <span>MEM // 89.2%</span>
-            <span>GPU // 92.4%</span>
-            <span>PING // ACTIVE</span>
-          </div>
+<body>
+  <main id="main-content" class="site-main">
+    <section class="home-hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Quantitative research · Machine learning</p>
+        <h1>Xiaoxian Wang</h1>
+        <p class="lede">I build tools for quantitative research, from generating trading signals to testing them with historical market data.</p>
+        <div class="actions">
+          <a class="cyber-btn" href="projects.html">Explore projects <span aria-hidden="true">↗</span></a>
+          <a class="secondary-link" href="about.html">About me <span aria-hidden="true">→</span></a>
         </div>
       </div>
-
-      <!-- Quick system links -->
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-16 text-left">
-        <a href="projects/neuraquant.html" class="cyber-card cyber-card-gold p-5 block" data-animate="up" data-delay="0.1">
-          <p class="text-[9px] font-mono text-gray-500 mb-1">// FLAGSHIP_STRATEGY</p>
-          <h3 class="font-cyber text-sm font-bold text-yellow-500 tech-title mb-1">NEURAQUANT ENGINE</h3>
-          <p class="text-xs text-gray-400">Ensemble ML market-prediction system · live demo inside</p>
-        </a>
-        <a href="investment.html" class="cyber-card p-5 block" data-animate="up" data-delay="0.2">
-          <p class="text-[9px] font-mono text-gray-500 mb-1">// LIVE_TELEMETRY</p>
-          <h3 class="font-cyber text-sm font-bold text-cyan-400 tech-title mb-1">ASSET MATRIX</h3>
-          <p class="text-xs text-gray-400">Real-time portfolio feeds &amp; alpha simulation</p>
-        </a>
-        <a href="contact.html" class="cyber-card p-5 block" data-animate="up" data-delay="0.3">
-          <p class="text-[9px] font-mono text-gray-500 mb-1">// SECURE_CHANNEL</p>
-          <h3 class="font-cyber text-sm font-bold text-green-400 tech-title mb-1">DATALINK CONNECT</h3>
-          <p class="text-xs text-gray-400">Open an encrypted comms channel</p>
-        </a>
+      <aside class="research-panel" aria-labelledby="featured-title">
+        <p class="eyebrow">Featured project</p>
+        <h2 id="featured-title">NeuraQuant</h2>
+        <p>An LLM-assisted workflow for researching and validating alpha factors in crypto markets.</p>
+        <ol class="research-steps">
+          <li><span aria-hidden="true">01</span> Generate factor hypotheses</li>
+          <li><span aria-hidden="true">02</span> Implement candidate factors</li>
+          <li><span aria-hidden="true">03</span> Backtest and record results</li>
+        </ol>
+        <a href="projects/neuraquant.html" class="secondary-link">View the workflow <span aria-hidden="true">→</span></a>
+      </aside>
+    </section>
+    <section class="home-index" aria-label="Education and links">
+      <div class="home-index-item">
+        <h2><a href="about.html#education">Education <span aria-hidden="true">↗</span></a></h2>
+        <p>UBC Master of Business Analytics<br />CQF with Distinction</p>
       </div>
-    </div>
-  </section>
-
-  <script>
-    // Terminal typing simulation
-    (() => {
-      const typingEl = document.getElementById('terminal-typing');
-      const outputs = [
-        "&gt; Loading strategy alpha matrices... <span class='text-green-400'>[LOADED]</span>",
-        "&gt; Fetching real-time market coordinates... <span class='text-green-400'>[SYNCED]</span>",
-        "&gt; Compiling NEURAQUANT ensemble weights... <span class='text-green-400'>[ACTIVE]</span>",
-        "&gt; SYS_OK: Standing by for user instruction..."
-      ];
-      let outputIdx = 0;
-      function nextStdoutLine() {
-        if (outputIdx < outputs.length) {
-          setTimeout(() => {
-            const div = document.createElement('div');
-            div.innerHTML = outputs[outputIdx];
-            typingEl.before(div);
-            outputIdx++;
-            outputIdx === outputs.length ? typingEl.remove() : nextStdoutLine();
-          }, 1400 + Math.random() * 900);
-        }
-      }
-      window.addEventListener('DOMContentLoaded', nextStdoutLine);
-    })();
-  </script>
+      <div class="home-index-item">
+        <h2><a href="investment.html">Investment <span aria-hidden="true">↗</span></a></h2>
+        <p>Asset allocations, market quotes and a strategy simulation</p>
+      </div>
+      <div class="home-index-item">
+        <h2><a href="contact.html">Contact <span aria-hidden="true">↗</span></a></h2>
+        <p>Email, LinkedIn and GitHub</p>
+      </div>
+    </section>
+  </main>
 </body>
 </html>

@@ -1,180 +1,68 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Xiaoxian Wang | About // Telemetry</title>
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-  <link rel="stylesheet" href="global.css?v=20260702c" />
-  <script src="global.js?v=20260702c"></script>
-  <style>
-    .about-photos img {
-      height: 240px;
-      width: 100%;
-      object-fit: cover;
-      object-position: center;
-    }
-    .about-container {
-      max-width: 1150px;
-      margin: 0 auto;
-      padding: 150px 20px 80px;
-      position: relative;
-      z-index: 10;
-    }
-  </style>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>About | Xiaoxian Wang</title>
+  <link rel="stylesheet" href="global.css?v=20261211" />
+  <script src="global.js?v=20261211" defer></script>
 </head>
-<body class="scanlines-overlay" data-bg="globe" data-accent="cyan">
-
-  <main class="about-container">
-    <!-- Title -->
-    <div class="mb-12 text-center" data-animate="down">
-      <p class="tech-label">// TELEMETRY IDENTITY PORTAL</p>
-      <h2 class="tech-title text-4xl md:text-5xl font-black text-white glow-text-cyan uppercase" data-scramble>ABOUT THE QUANT</h2>
-    </div>
-
-    <!-- Identity block -->
-    <div class="grid grid-cols-1 lg:grid-cols-5 gap-6 mb-12 items-start">
-      <div class="cyber-card holo-sweep lg:col-span-3" data-tilt data-animate="left">
-        <span class="sweep"></span>
-        <p class="text-[9px] font-mono text-gray-500 mb-4">// IDENTITY_METRIC // SUBJECT: WANG_X</p>
-        <h3 class="tech-title text-xl text-cyan-400 mb-4">IDENTITY MATRIX</h3>
-        <p class="text-sm text-gray-300 leading-relaxed mb-4">
-          I am <span class="text-white font-semibold">Xiaoxian Wang</span> — a machine learning developer,
-          quantitative strategist, and business analyst operating at the boundary where raw market
-          data meets neural computation.
-        </p>
-        <p class="text-sm text-gray-400 leading-relaxed mb-6">
-          Recognized as an Intel Edge AI Developer and a Prestige member of the Intel Partner
-          Alliance, I deploy optimized edge-intelligence systems to decode financial signals and
-          drive high-throughput execution.
-        </p>
-        <div class="grid grid-cols-3 gap-3 mb-6">
-          <div class="metric-block text-center">
-            <div class="metric-label">Focus</div>
-            <div class="metric-value text-cyan-400 text-sm">QUANT · ML</div>
-          </div>
-          <div class="metric-block text-center">
-            <div class="metric-label">Base</div>
-            <div class="metric-value text-white text-sm">VANCOUVER</div>
-          </div>
-          <div class="metric-block text-center">
-            <div class="metric-label">Status</div>
-            <div class="metric-value text-green-400 text-sm">ACTIVE</div>
-          </div>
-        </div>
-        <div class="terminal-panel text-[11px] text-cyan-400/90 select-none">
-          <div class="terminal-head">
-            <span class="term-dot bg-red-500/60"></span>
-            <span class="term-dot bg-yellow-500/60"></span>
-            <span class="term-dot bg-green-500/60"></span>
-            <span class="text-[9px] text-gray-600 ml-2 font-mono">operating_thesis.md</span>
-          </div>
-          <div class="p-4 font-mono space-y-2">
-            <div class="text-gray-300">"Measure first. Model second. Ship what survives validation."</div>
-            <div>&gt; BUILDS: ML pipelines, alpha research tools, and edge-AI demos</div>
-            <div>&gt; SIGNAL: WorldQuant Brain gold alphas + Intel edge-AI ecosystem</div>
-            <div>&gt; DIRECTION: risk-aware analytics for noisy real-world data <span class="animate-pulse">_</span></div>
-          </div>
-        </div>
+<body>
+  <main id="main-content" class="site-main">
+    <header class="page-intro">
+      <h1>About</h1>
+    </header>
+    <section class="about-grid" aria-labelledby="profile-heading">
+      <div class="profile-copy">
+        <h2 id="profile-heading">Xiaoxian Wang</h2>
+        <p>I’m a machine learning developer and quantitative strategist based in Vancouver. My work spans market data, quantitative signals, and business analytics.</p>
+        <p>I am an Intel Edge AI Developer and a Prestige member of the Intel Partner Alliance. My projects include machine learning pipelines, alpha research tools, and edge AI applications.</p>
+        <blockquote>“Measure first. Model second. Ship what survives validation.”</blockquote>
       </div>
-
-      <div class="flex flex-col gap-5 lg:col-span-2 about-photos" data-animate="right">
-        <div class="media-frame">
-          <span class="frame-tag">LOC // 2023 INTEL LOEM SUMMIT · MACAU</span>
-          <img src="pictures/intel_summit.jpg" alt="Intel LOEM Summit, Macau" loading="lazy" />
-        </div>
-        <div class="media-frame">
-          <span class="frame-tag">TELEMETRY // WITH INTEL VPs J.KALVIN · D.GUZZI &amp; PRC GM YE ZONG</span>
-          <img src="pictures/group_picture.jpg" alt="Group picture with Intel executives" loading="lazy" />
-        </div>
+      <div class="about-photos">
+        <figure class="media-frame">
+          <img src="pictures/intel_summit.jpg" alt="Intel LOEM Summit in Macau" />
+          <figcaption>Intel LOEM Summit · Macau, 2023</figcaption>
+        </figure>
+        <figure class="media-frame">
+          <img src="pictures/group_picture.jpg" alt="Xiaoxian Wang with Intel executives" loading="lazy" />
+          <figcaption>With Intel executives at the summit</figcaption>
+        </figure>
       </div>
-    </div>
-
-    <!-- Credentials -->
-    <div class="hud-divider" data-animate="up"><span>SYS_CRED // DECRYPTED</span></div>
-    <div class="cyber-card mb-12" data-animate="up">
-      <div class="flex justify-between items-center mb-6">
-        <h4 class="tech-title text-lg text-white">LICENSES &amp; ACCREDITATIONS</h4>
-        <span class="status-chip chip-green">SYS_CRED: VALID</span>
-      </div>
-      <ul class="grid grid-cols-1 md:grid-cols-2 gap-4 list-none p-0 m-0 text-sm">
-        <li class="metric-block" data-animate="up" data-delay="0.05">
-          <span class="text-yellow-500 font-mono text-xs">[★] WORLDQUANT BRAIN PLATFORM</span>
-          <p class="text-gray-400 text-xs mt-1 mb-0">Gold Level Alphas Issuer &amp; Ranked Top 10% Globally</p>
+    </section>
+    <section class="ruled-section" aria-labelledby="accreditations">
+      <h2 id="accreditations">Licenses &amp; accreditations</h2>
+      <ul class="credential-list">
+        <li><h3>WorldQuant BRAIN</h3><p>Gold Level Alphas Issuer &amp; Ranked Top 10% Globally</p></li>
+        <li><h3>Shenzhen Stock Exchange</h3><p>ETF Financial Strategist Qualification (Junior Level)</p></li>
+        <li><h3>Microsoft Azure</h3><p>Azure AI Fundamentals (AI-900 Accreditation)</p></li>
+        <li><h3>Intel Edge AI Developer</h3><p>Edge Core Architecture Acceleration &amp; Inference Optimization</p></li>
+        <li><h3>Microsoft Office Specialist</h3><p>Expert Certification (Microsoft 365 Apps Deployment)</p></li>
+        <li><h3>Google Analytics</h3><p>Advanced User and Data Operations Certification</p></li>
+      </ul>
+    </section>
+    <section class="ruled-section" aria-labelledby="education">
+      <h2 id="education">Education</h2>
+      <ul class="education-list">
+        <li>
+          <div class="education-date">2026</div>
+          <div><h3>Certificate in Quantitative Finance (CQF)</h3><p>CQF Institute, UK</p><p><strong class="distinction">Awarded with Distinction</strong> · CQF Learning Incentive Scholarship</p></div>
         </li>
-        <li class="metric-block" data-animate="up" data-delay="0.1">
-          <span class="text-cyan-400 font-mono text-xs">[01] SHENZHEN STOCK EXCHANGE</span>
-          <p class="text-gray-400 text-xs mt-1 mb-0">ETF Financial Strategist Qualification (Junior Level)</p>
+        <li>
+          <div class="education-date">2025–2026</div>
+          <div><h3>Master of Business Analytics (MBAN)</h3><p>University of British Columbia</p><p>Completed in 2026 · Accelerated Career Scholarship</p></div>
         </li>
-        <li class="metric-block" data-animate="up" data-delay="0.15">
-          <span class="text-cyan-400 font-mono text-xs">[02] MICROSOFT CERTIFIED SYSTEMS</span>
-          <p class="text-gray-400 text-xs mt-1 mb-0">Azure AI Fundamentals (AI-900 Accreditation)</p>
+        <li>
+          <div class="education-date">2025–2027</div>
+          <div><h3>MSc in Financial Engineering</h3><p>WorldQuant University</p><p>Pricing models, risk analysis and signal modeling</p></div>
         </li>
-        <li class="metric-block" data-animate="up" data-delay="0.2">
-          <span class="text-cyan-400 font-mono text-xs">[03] INTEL EDGE AI DEVELOPER</span>
-          <p class="text-gray-400 text-xs mt-1 mb-0">Edge Core Architecture Acceleration &amp; Inference Optimization</p>
-        </li>
-        <li class="metric-block" data-animate="up" data-delay="0.25">
-          <span class="text-cyan-400 font-mono text-xs">[04] MICROSOFT OFFICE SPECIALIST</span>
-          <p class="text-gray-400 text-xs mt-1 mb-0">Expert Certification (Microsoft 365 Apps Deployment)</p>
-        </li>
-        <li class="metric-block" data-animate="up" data-delay="0.3">
-          <span class="text-cyan-400 font-mono text-xs">[05] GOOGLE ANALYTICS SUITE</span>
-          <p class="text-gray-400 text-xs mt-1 mb-0">Advanced User and Data Operations Certification</p>
+        <li>
+          <div class="education-date">2021–2025</div>
+          <div><h3>Bachelor of Arts in Economics</h3><p>University of British Columbia</p><p>Distinction · International Student Scholarship</p></div>
         </li>
       </ul>
-    </div>
-
-    <!-- Education -->
-    <div class="hud-divider" data-animate="up"><span>EDU_TRACK // VERIFIED</span></div>
-    <div class="cyber-card" data-animate="up">
-      <div class="flex justify-between items-center mb-8">
-        <h4 class="tech-title text-lg text-white">ACADEMIC MATRIX</h4>
-        <span class="status-chip chip-cyan">EDU_TRACK: VERIFIED</span>
-      </div>
-      <div class="edu-timeline">
-        <div class="edu-node" data-animate="left" data-delay="0.05">
-          <div class="flex flex-wrap justify-between items-baseline gap-2">
-            <h5 class="text-sm text-cyan-400 m-0 tech-title">CQF INSTITUTE, UK</h5>
-            <span class="font-mono text-[10px] text-gray-500">2026.1 – 2026.6</span>
-          </div>
-          <p class="text-xs text-gray-300 mt-1 mb-1">Certificate in Quantitative Finance (CQF Candidate)</p>
-          <p class="text-[11px] font-mono text-yellow-500/80 m-0">&gt;&gt; Award: CQF Learning Incentive Scholarship</p>
-        </div>
-        <div class="edu-node" data-animate="left" data-delay="0.1">
-          <div class="flex flex-wrap justify-between items-baseline gap-2">
-            <h5 class="text-sm text-cyan-400 m-0 tech-title">UNIVERSITY OF BRITISH COLUMBIA</h5>
-            <span class="font-mono text-[10px] text-gray-500">2025 – 2026</span>
-          </div>
-          <p class="text-xs text-gray-300 mt-1 mb-1">Master of Business Analytics (MBAN)</p>
-          <p class="text-[11px] font-mono text-yellow-500/80 m-0">&gt;&gt; Award: Accelerated Career Scholarship</p>
-        </div>
-        <div class="edu-node" data-animate="left" data-delay="0.15">
-          <div class="flex flex-wrap justify-between items-baseline gap-2">
-            <h5 class="text-sm text-cyan-400 m-0 tech-title">WORLDQUANT UNIVERSITY</h5>
-            <span class="font-mono text-[10px] text-gray-500">2025 – 2027</span>
-          </div>
-          <p class="text-xs text-gray-300 mt-1 mb-1">MSc in Financial Engineering</p>
-          <p class="text-[11px] font-mono text-yellow-500/80 m-0">&gt;&gt; Focus: Continuous pricing models, risk analysis &amp; signal modeling</p>
-        </div>
-        <div class="edu-node" data-animate="left" data-delay="0.2">
-          <div class="flex flex-wrap justify-between items-baseline gap-2">
-            <h5 class="text-sm text-cyan-400 m-0 tech-title">UNIVERSITY OF BRITISH COLUMBIA</h5>
-            <span class="font-mono text-[10px] text-gray-500">2021 – 2025</span>
-          </div>
-          <p class="text-xs text-gray-300 mt-1 mb-1">Bachelor of Arts in Economics (Distinction)</p>
-          <p class="text-[11px] font-mono text-yellow-500/80 m-0">&gt;&gt; Award: International Student Scholarship</p>
-        </div>
-      </div>
-    </div>
-
-    <div class="text-center mt-12" data-animate="up">
-      <a href="projects.html" class="cyber-btn">EXPLORE PROJECTS &gt;</a>
-    </div>
+    </section>
+    <a class="secondary-link" href="projects.html">Explore projects <span aria-hidden="true">→</span></a>
   </main>
-
 </body>
 </html>

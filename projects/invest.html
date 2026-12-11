@@ -1,93 +1,50 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ML-Driven Quantitative Trading Strategy</title>
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-  <link rel="stylesheet" href="../global.css?v=20260702c" />
-  <script src="../global.js?v=20260702c"></script>
-  <style>
-    .proj-container {
-      max-width: 900px;
-      margin: 0 auto;
-      padding: 150px 20px 80px;
-      position: relative;
-      z-index: 10;
-    }
-    .proj-list { list-style: none; padding: 0; margin: 0; }
-    .proj-list li {
-      position: relative;
-      padding-left: 1.4rem;
-      margin-bottom: .8rem;
-      font-size: .82rem;
-      color: #9ca3af;
-      line-height: 1.65;
-    }
-    .proj-list li::before {
-      content: '';
-      position: absolute; left: 0; top: 9px;
-      width: 7px; height: 7px;
-      background: var(--q-gold);
-      box-shadow: 0 0 7px rgba(255,170,0,.6);
-      transform: rotate(45deg);
-    }
-    .proj-list li strong { color: #e5e7eb; }
+  <title>Quantitative Trading Engine | Xiaoxian Wang</title>
+  <link rel="stylesheet" href="../global.css?v=20261211" />
+  <script src="../global.js?v=20261211"></script>
+  </head>
+<body>
 
-    .back-fab {
-      position: fixed;
-      top: 104px; left: 18px;
-      z-index: 900;
-      padding: .5rem 1.1rem;
-      font-size: .66rem;
-    }
-    @media (max-width: 900px) {
-      .back-fab { top: auto; bottom: 18px; left: 18px; }
-    }
-  </style>
-</head>
-<body class="scanlines-overlay" data-bg="cubes" data-accent="gold">
+  <main id="main-content" class="proj-container legacy-main">
+  <a href="../projects.html" class="cyber-btn cyber-btn-gold back-fab">← All projects</a>
 
-  <main class="proj-container">
-  <a href="../projects.html" class="cyber-btn cyber-btn-gold back-fab">&lt; PROJECTS</a>
-
-    <div class="text-center mb-10" data-animate="down">
-      <p class="tech-label">// CHANNEL_07 // ALPHA PIPELINE</p>
-      <h1 class="tech-title text-3xl md:text-5xl font-black text-white glow-text-cyan uppercase leading-tight" data-scramble>QUANTITATIVE TRADING ENGINE</h1>
-      <p class="font-mono text-[10px] text-gray-500 tracking-widest uppercase mt-3">Machine Learning-Driven Trading Strategy</p>
+    <div class="text-center mb-10">
+      <h1 class="tech-title text-3xl md:text-5xl  text-white   leading-tight">Quantitative Trading Engine</h1>
+      <p class="font-mono text-[10px] text-gray-500   mt-3">Machine Learning-Driven Trading Strategy</p>
     </div>
 
-    <div class="cyber-card cyber-card-gold mb-6" data-animate="up">
-      <h2 class="tech-title text-lg text-yellow-500 mb-4">MISSION BRIEF</h2>
+    <div class="cyber-card cyber-card-gold mb-6">
+      <h2 class="tech-title text-lg text-yellow-500 mb-4">Overview</h2>
       <p class="text-sm text-gray-300 leading-relaxed mb-3">In a market environment characterized by inefficiencies, there is significant opportunity to predict future movements using historical data and public information. This project develops a comprehensive grading system composed of two key components.</p>
 
     </div>
-    <div class="cyber-card mb-6" data-animate="up">
-      <h2 class="tech-title text-lg text-cyan-400 mb-4">01 // TREND SIMILARITY ANALYSIS</h2>
+    <div class="cyber-card mb-6">
+      <h2 class="tech-title text-lg text-cyan-400 mb-4">Trend similarity analysis</h2>
       <p class="text-sm text-gray-300 leading-relaxed mb-3">Evaluates the similarity between historical and current market trends. The closer the alignment between past and present trends, the higher the score assigned — indicating a greater likelihood of repeating patterns.</p>
 
     </div>
-    <div class="cyber-card mb-6" data-animate="up">
-      <h2 class="tech-title text-lg text-cyan-400 mb-4">02 // LLM SENTIMENT ANALYSIS</h2>
+    <div class="cyber-card mb-6">
+      <h2 class="tech-title text-lg text-cyan-400 mb-4">LLM sentiment analysis</h2>
       <p class="text-sm text-gray-300 leading-relaxed mb-3">Leveraging advanced large language models, this component analyzes public information — both positive and negative news. The severity and impact of news events are quantified and contribute to the overall score.</p>
 
     </div>
-    <div class="cyber-card mb-6" data-animate="up">
-      <h2 class="tech-title text-lg text-green-400 mb-4">SIGNAL FUSION</h2>
+    <div class="cyber-card mb-6">
+      <h2 class="tech-title text-lg text-green-400 mb-4">Signal fusion</h2>
       <p class="text-sm text-gray-300 leading-relaxed mb-3">Combining both components, the grading system provides predictive insight into short-term micro-trends, enabling more informed trading decisions in a volatile market environment.</p>
 
     </div>
-    <div class="media-frame mb-6" data-animate="scale">
+    <div class="media-frame mb-6">
       <span class="frame-tag">TELEMETRY // QUANT TRADING WITH BITCOIN</span>
-      <img src="pictures/trade.png" alt="TELEMETRY // QUANT TRADING WITH BITCOIN" loading="lazy" />
+      <img src="pictures/trade.png" alt="Quant trading with bitcoin" loading="lazy" />
     </div>
 
 
-    <div class="text-center mt-12 flex flex-wrap justify-center gap-4" data-animate="up">
-      <a href="../projects.html" class="cyber-btn cyber-btn-gold">&lt; BACK TO PROJECTS</a>
+    <div class="text-center mt-12 flex flex-wrap justify-center gap-4">
+      <a href="../projects.html" class="cyber-btn cyber-btn-gold">← All projects</a>
 
     </div>
   </main>
